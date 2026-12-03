@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "krishto"
+version = "1.0.0"
+description = "Modern, versioned, authenticated encryption for Python"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "K.A. Ishan Oshada", email = "ic31908@gmail.com" }]
+dependencies = []
+
+[project.optional-dependencies]
+fast = ["cryptography>=42"]
+dev = ["pytest>=8", "cryptography>=42"]
+
+[project.scripts]
+krishto = "krishto.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["krishto*"]
+
+[tool.setuptools.package-data]
+krishto = ["py.typed"]
