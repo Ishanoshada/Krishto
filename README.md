@@ -141,3 +141,7 @@ authenticated blobs.
 - Treat authentication failures as untrusted or corrupt input.
 - The stdlib backend uses HMAC-SHA256 for both keystream generation and the final MAC; AES-GCM or
   ChaCha20-Poly1305 are preferred when `cryptography` is available.
+
+
+  ![Views](https://dynamic-repo-badges.vercel.app/svg/count/7/Repository%20Views/krishto)
+
